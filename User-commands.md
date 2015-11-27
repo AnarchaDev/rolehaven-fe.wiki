@@ -79,7 +79,7 @@ Room switches the user's selected room. The selected room is the one that the us
 Unfollow will unfollow a room for the user. The user will no longer receive messages sent in the room in your feed.
 
 **Usage**
-* **unfollow* _roomname_
+* **unfollow** _roomname_
 
 # misc
 
@@ -128,18 +128,28 @@ Command used in cmd mode: **mode chat** Note the absence of **-**
 Message sent in cmd mode: **msg Hello!**
 
 ## password
+Password changes the user's password
 
 **Usage**
+* **password**
+* Enter your old password
+* Enter your new password
+* Repeat your new password
 
 ## time
+Time shows the current time (taken from the server)
 
 **Usage**
+* **time**
 
 ## weather
+Weather shows the weather today and a couple of days in the future
 
 **Usage**
+* **weather**
 
 ## whoami
+Whoami shows information about the user
 
 **Usage**
 
