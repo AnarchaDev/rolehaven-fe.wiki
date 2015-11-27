@@ -12,7 +12,7 @@ Broadcast sends a message to ALL users.
 * Double-check the preview of the message. Enter **yes** to accept the message. Enter anything else to cancel the command.
 
 ## importantmsg
-Importantmsg sends a message to ALL users. It has more visual flare and the option of sending part of the message as morse code too.
+Importantmsg sends a message to ALL users. It has more visual flare and the option of sending part of the message as morse code.
 
 **Usage**
 * **importantmsg**
@@ -28,7 +28,7 @@ Morse sends morse signals (sound and code) to all users.
 * **morse** _sos_
 
 ## msg
-Msg sends a message to the room you have selected. Every user in that room will be able to read it.
+Msg sends a message to the room the user has selected. Every user in that room will be able to read it. See command **room** on how to select a room.
 
 **Usage**
 * **msg** _Hello, everyone!_
@@ -42,7 +42,7 @@ Whisper sends a message to one specific user. Only that user will be able to rea
 # Rooms
 
 ## createroom
-Createroom creates a chat room which you and other users can join.
+Createroom creates a chat room which users can join. The creator will automatically start following the room.
 
 **Usage**
 * **createroom* _roomName_
@@ -50,54 +50,82 @@ Createroom creates a chat room which you and other users can join.
 * Repeat the password if you chose to enter a password in the previous step.
 
 ## follow
-Follow makes you follow a new room. You will receive all messages sent to the room in your feed. The room will not be set as your selected room (see command **room**).
+Follow makes the user follow a new room. The user will receive all messages sent to the room in its feed. The room will not be set as the user's selected room (see command **room**).
 
 **Usage**
 * **follow** _roomName_
 * Enter the password for the room. Some rooms require no password.
 
 ## myrooms
-Myrooms shows all the rooms you are following and/or have created
+Myrooms shows all the rooms the user is following and/or has created.
 
 **Usage**
+* **myrooms**
 
 ## removeroom
+Removeroom allows the user to remove a room that the user has created.
 
 **Usage**
+* **removeroom** _roomname_
+* Enter **yes** to remove the room. Enter anything else to cancel the command.
 
 ## room
+Room switches the user's selected room. The selected room is the one that the user will send messages to and the one that is shown on the bottom left of the screen. The user has to be following the room to use this command on it.
 
 **Usage**
+* **room** _roomname_
 
 ## unfollow
+Unfollow will unfollow a room for the user. The user will no longer receive messages sent in the room in your feed.
 
 **Usage**
-
-## updateroom
-
-**Usage**
+* **unfollow* _roomname_
 
 # misc
 
 ## clear
+Clear clears the screen of all text.
 
 **Usage**
+* **clear**
 
 ## help
+Help shows all available commands and suggestions on how to use the terminal.
 
 **Usage**
+* **help**
 
 ## list
+List lists users, rooms or devices, depending on the input from the user.
 
 **Usage**
+* **list users** lists all users and shows which ones are currently online  
+OR  
+* **list rooms** lists all rooms  
+OR  
+* **list devices** lists all registered devices and the last user which logged on to each device 
 
 ## logout
+Logout logs out the user.
 
 **Usage**
+* **logout**
 
 ## mode
+Mode changes the input method, depending on user input. Default mode is cmd mode. 
+
+Cmd mode interprets everything written as commands. The user has to use **msg** to send a message.
+
+Chat mode interprets everything written as messages. The user no longer has to use **msg** to send messages, but the user will have to prepend commands with **-** or **/** (e.g. **-mode**)
 
 **Usage**
+* **mode chat**  
+Command used in chat mode: **-mode cmd**  
+Message sent in chat mode: **Hello!** Note the absence of **msg**  
+OR  
+* **mode cmd**  
+Command used in cmd mode: **mode chat** Note the absence of **-**  
+Message sent in cmd mode: **msg Hello!**
 
 ## password
 
@@ -120,30 +148,6 @@ Myrooms shows all the rooms you are following and/or have created
 **Usage**
 
 ## locate
-
-**Usage**
-
-## banuser
-
-**Usage**
-
-## unbanuser
-
-**Usage**
-
-## updatecommand
-
-**Usage**
-
-## updatedevice
-
-**Usage**
-
-## updateuser
-
-**Usage**
-
-## verifyuser
 
 **Usage**
 
@@ -170,5 +174,35 @@ Myrooms shows all the rooms you are following and/or have created
 **Usage**
 
 ## moduleraid
+
+**Usage**
+
+# Admin
+
+## banuser
+
+**Usage**
+
+## unbanuser
+
+**Usage**
+
+## updatecommand
+
+**Usage**
+
+## updatedevice
+
+**Usage**
+
+## updateuser
+
+**Usage**
+
+## verifyuser
+
+**Usage**
+
+## updateroom
 
 **Usage**
